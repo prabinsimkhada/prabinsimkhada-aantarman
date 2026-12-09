@@ -1,0 +1,7 @@
+name = "aantarman"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "POEMS"
+id = "bbfea332a60f430bb1a0317d6cf9be3f"
